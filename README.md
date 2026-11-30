@@ -84,7 +84,7 @@ A live tracker of what I'm working on. It's rendered from [`data/tracker.json`](
 | Repository | Language | ⭐ | Last push |
 |---|---|---|---|
 | [vr-cube-placement](https://github.com/ZeonArc/vr-cube-placement) | C# | 0 | 7d ago |
-| [booking](https://github.com/ZeonArc/booking) | JavaScript | 0 | 36d ago |
+| [booking](https://github.com/ZeonArc/booking) | JavaScript | 0 | 37d ago |
 | [WebPort](https://github.com/ZeonArc/WebPort) | TypeScript | 1 | 59d ago |
 | [ArcEngineC-](https://github.com/ZeonArc/ArcEngineC-) | C# | 1 | 67d ago |
 | [DevLeap-AI](https://github.com/ZeonArc/DevLeap-AI) | TypeScript | 1 | 102d ago |
@@ -93,7 +93,7 @@ A live tracker of what I'm working on. It's rendered from [`data/tracker.json`](
 </details>
 
 <!--UPDATED:START-->
-<sub>Last updated: 2026-11-29 20:27 UTC</sub>
+<sub>Last updated: 2026-11-30 08:11 UTC</sub>
 <!--UPDATED:END-->
 
 ---
