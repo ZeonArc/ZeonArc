@@ -93,7 +93,7 @@ A live tracker of what I'm working on. It's rendered from [`data/tracker.json`](
 </details>
 
 <!--UPDATED:START-->
-<sub>Last updated: 2026-12-16 17:09 UTC</sub>
+<sub>Last updated: 2026-12-17 00:00 UTC</sub>
 <!--UPDATED:END-->
 
 ---
