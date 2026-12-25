@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="Harish V, game developer, terminal profile">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:19px;white-space:pre}.c{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect x="1" y="1" width="1198" height="498" rx="14" fill="#151515" stroke="#3a3a3a" stroke-width="2"/>
+<path d="M2 44H1198" stroke="#3a3a3a" stroke-width="2"/>
+<circle cx="28" cy="23" r="7" fill="#fb4934"/>
+<circle cx="52" cy="23" r="7" fill="#fabd2f"/>
+<circle cx="76" cy="23" r="7" fill="#79ff97"/>
+<text x="600" y="29" text-anchor="middle" fill="#9f9f9f">zeonarc@github: ~</text>
+<text x="36" y="84" fill="#79ff97">$ <tspan fill="#fff">whoami --verbose</tspan></text>
+<rect x="100" y="150" width="56" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="296" y="150" width="56" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="72" y="164" width="308" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="58" y="178" width="336" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="58" y="192" width="56" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="114" y="192" width="14" height="14" fill="#ffffff" shape-rendering="crispEdges"/>
+<rect x="128" y="192" width="196" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="324" y="192" width="14" height="14" fill="#fabd2f" shape-rendering="crispEdges"/>
+<rect x="338" y="192" width="56" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="44" y="206" width="70" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="114" y="206" width="14" height="14" fill="#ffffff" shape-rendering="crispEdges"/>
+<rect x="128" y="206" width="196" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="324" y="206" width="14" height="14" fill="#fabd2f" shape-rendering="crispEdges"/>
+<rect x="338" y="206" width="70" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="44" y="220" width="42" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="86" y="220" width="70" height="14" fill="#ffffff" shape-rendering="crispEdges"/>
+<rect x="156" y="220" width="42" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="198" y="220" width="14" height="14" fill="#9f9f9f" shape-rendering="crispEdges"/>
+<rect x="212" y="220" width="28" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="240" y="220" width="14" height="14" fill="#9f9f9f" shape-rendering="crispEdges"/>
+<rect x="254" y="220" width="42" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="296" y="220" width="14" height="14" fill="#fb4934" shape-rendering="crispEdges"/>
+<rect x="310" y="220" width="42" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="352" y="220" width="14" height="14" fill="#8ec07c" shape-rendering="crispEdges"/>
+<rect x="366" y="220" width="42" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="44" y="234" width="70" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="114" y="234" width="14" height="14" fill="#ffffff" shape-rendering="crispEdges"/>
+<rect x="128" y="234" width="196" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="324" y="234" width="14" height="14" fill="#d3869b" shape-rendering="crispEdges"/>
+<rect x="338" y="234" width="70" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="44" y="248" width="70" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="114" y="248" width="14" height="14" fill="#ffffff" shape-rendering="crispEdges"/>
+<rect x="128" y="248" width="196" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="324" y="248" width="14" height="14" fill="#d3869b" shape-rendering="crispEdges"/>
+<rect x="338" y="248" width="70" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="44" y="262" width="364" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="44" y="276" width="364" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="44" y="290" width="112" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="296" y="290" width="112" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="44" y="304" width="98" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="310" y="304" width="98" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="58" y="318" width="70" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="324" y="318" width="70" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="72" y="332" width="42" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<rect x="338" y="332" width="42" height="14" fill="#3b5bdb" shape-rendering="crispEdges"/>
+<text x="470" y="128" fill="#79ff97" font-weight="700">harish@zeonarc</text><path d="M470 140h680" stroke="#3a3a3a" stroke-width="2"/>
+<text x="470" y="168" fill="#fabd2f">Name</text><text x="595" y="168" fill="#e6e6e6">Harish V</text>
+<text x="470" y="194" fill="#fabd2f">Role</text><text x="595" y="194" fill="#e6e6e6">Game Developer · Gameplay Systems &amp; AI</text>
+<text x="470" y="220" fill="#fabd2f">Study</text><text x="595" y="220" fill="#e6e6e6">B.Tech CSE @ SRMIST Trichy, 2023-2027</text>
+<text x="470" y="246" fill="#fabd2f">Based</text><text x="595" y="246" fill="#e6e6e6">Tamil Nadu, India</text>
+<text x="470" y="272" fill="#fabd2f">Engines</text><text x="595" y="272" fill="#e6e6e6">Unity 6, Unreal Engine 5</text>
+<text x="470" y="298" fill="#fabd2f">Langs</text><text x="595" y="298" fill="#e6e6e6">C#, C++, Python, TypeScript, Java</text>
+<text x="470" y="324" fill="#fabd2f">XR</text><text x="595" y="324" fill="#e6e6e6">OpenXR, XR Interaction Toolkit</text>
+<text x="470" y="350" fill="#fabd2f">Cert</text><text x="595" y="350" fill="#e6e6e6">Unity Certified Associate</text>
+<text x="470" y="376" fill="#fabd2f">Club</text><text x="595" y="376" fill="#e6e6e6">Founder &amp; President, GForge Game Dev</text>
+<text x="470" y="402" fill="#fabd2f">Building</text><text x="595" y="402" fill="#e6e6e6">Shhhh! · co-op scavenging in Unity 6</text>
+<text x="470" y="428" fill="#fabd2f">Status</text><text x="595" y="428" fill="#e6e6e6">Open to internships &amp; full-time roles</text>
+<rect x="595" y="446" width="36" height="16" fill="#fb4934"/>
+<rect x="631" y="446" width="36" height="16" fill="#fabd2f"/>
+<rect x="667" y="446" width="36" height="16" fill="#79ff97"/>
+<rect x="703" y="446" width="36" height="16" fill="#8ec07c"/>
+<rect x="739" y="446" width="36" height="16" fill="#3b5bdb"/>
+<rect x="775" y="446" width="36" height="16" fill="#d3869b"/>
+<text x="36" y="470" fill="#79ff97">$</text><rect class="c" x="58" y="454" width="11" height="20" fill="#79ff97"/></svg>
