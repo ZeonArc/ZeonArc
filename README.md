@@ -1,59 +1,95 @@
+<img src="assets/profile_tui.svg" width="100%" alt="Harish V: game developer, gameplay systems and AI, B.Tech CSE at SRMIST Trichy" />
+
 <div align="center">
 
-<img src="assets/banner.svg" alt="Harish V — Unity Game Developer, Gameplay Programmer, AI Systems Engineer" width="100%" />
+<details>
+<summary><h3>Achievements & Toolbox 🏅</h3></summary>
 
-<a href="https://github.com/ZeonArc">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=780&lines=Unity+Developer;Gameplay+Programmer;AI-Integrated+Systems;Procedural+World+Generation;Full-Stack+Developer;Building+Immersive+Experiences" alt="Typing animation of roles" />
-</a>
+<img src="assets/achievements.svg" width="100%" alt="Unity Certified Associate; Founder and President of GForge Game Dev Club" />
 
-<br><br>
+| Game Dev | Full-Stack | Tools |
+|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=unity,unreal,cs,cpp,blender&perline=3" alt="Unity, Unreal, C#, C++, Blender" /> | <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,ts,mongodb,tailwind&perline=3" alt="React, Next.js, Node.js, TypeScript, MongoDB, Tailwind" /> | <img src="https://skillicons.dev/icons?i=git,github,docker,firebase,gcp,linux&perline=3" alt="Git, GitHub, Docker, Firebase, GCP, Linux" /> |
 
-<a href="https://linkedin.com/in/harishvdev"><img src="https://img.shields.io/badge/LinkedIn-Harish%20V-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://harishvportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-<a href="mailto:harishvofficialwork@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=ZeonArc&style=flat-square&color=00bfff&label=Profile+Views" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/ZeonArc?style=flat-square&color=00bfff&label=Followers" alt="Followers" />
-<img src="https://img.shields.io/github/stars/ZeonArc?style=flat-square&color=f5c518&label=Stars" alt="Stars" />
+</details>
 
 </div>
 
----
+<!-- POKEMON:START (delete down to POKEMON:END if the game server goes offline) -->
+<h3>🎮 Let's play Pokémon together~</h3>
+<table align="left" border="2" cellpadding="12" cellspacing="0">
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://toy.cloudreve.org/image" width="280" alt="Live shared Pokémon game screen"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <table border="0" cellpadding="6" cellspacing="0">
+        <tr>
+          <td align="center" valign="middle">
+            <table border="0" cellpadding="0" cellspacing="0">
+              <tr>
+                <td width="55"></td>
+                <td align="center"><a href="https://toy.cloudreve.org/control?button=2&callback=https://github.com/ZeonArc"><img src="assets/pad/up.svg" width="55" alt="up"/></a></td>
+                <td width="55"></td>
+              </tr>
+              <tr>
+                <td align="center"><a href="https://toy.cloudreve.org/control?button=1&callback=https://github.com/ZeonArc"><img src="assets/pad/left.svg" width="55" alt="left"/></a></td>
+                <td width="55"></td>
+                <td align="center"><a href="https://toy.cloudreve.org/control?button=0&callback=https://github.com/ZeonArc"><img src="assets/pad/right.svg" width="55" alt="right"/></a></td>
+              </tr>
+              <tr>
+                <td width="55"></td>
+                <td align="center"><a href="https://toy.cloudreve.org/control?button=3&callback=https://github.com/ZeonArc"><img src="assets/pad/down.svg" width="55" alt="down"/></a></td>
+                <td width="55"></td>
+              </tr>
+            </table>
+          </td>
+          <td align="center" valign="middle">
+            <a href="https://toy.cloudreve.org/control?button=5&callback=https://github.com/ZeonArc"><img src="assets/pad/b.svg" width="50" alt="b"/></a><br>
+            <a href="https://toy.cloudreve.org/control?button=4&callback=https://github.com/ZeonArc"><img src="assets/pad/a.svg" width="50" alt="a"/></a>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" align="center"><br>
+            <a href="https://toy.cloudreve.org/control?button=6&callback=https://github.com/ZeonArc"><img src="assets/pad/select.svg" width="65" alt="select"/></a> <a href="https://toy.cloudreve.org/control?button=7&callback=https://github.com/ZeonArc"><img src="assets/pad/start.svg" width="65" alt="start"/></a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+<!-- POKEMON:END -->
 
-## 👋 About Me
+<div align="right">
+<h3>📊 Stats & Socials :3</h3>
+<img src="profile-summary-card-output/tokyonight/3-stats.svg" height="175" alt="GitHub stats" /><br>
+<br>
+<img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" height="175" alt="Top languages by repository" /><br>
+<br>
+<a href="https://linkedin.com/in/harishvdev"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://harishvgamedev.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-151515?style=for-the-badge&logo=vercel&logoColor=white"/></a><br>
+<a href="https://zeonarc.itch.io"><img alt="itch.io" src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white"/></a>
+<a href="mailto:harishvofficialwork@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</div>
 
-I'm a game developer who enjoys the space where **gameplay systems**, **AI** and **real-time performance** meet. I build scalable, well-architected systems in Unity and ship full-stack products on the side.
+<br clear="all">
 
-```cpp
-class HarishV {
-public:
-    string role           = "Game Developer";
-    string specialization = "Gameplay Systems & AI";
+<h3 align="center">Things I've Built 🚀</h3>
 
-    vector<string> technologies = {
-        "Unity", "C#", "Unreal Engine",
-        "Next.js", "AI Integration", "Procedural Generation"
-    };
+| Project | What it is | Built with |
+|---|---|---|
+| [**Shhhh!**](https://harishvgamedev.vercel.app/projects/shhhh) | Co-op scavenging game where your real voice is the weapon, and the monsters can hear it. In development. | Unity 6, C#, URP, Blender |
+| [**Project Equilibrium**](https://zeonarc.itch.io/project-equilibrium) | Dark puzzle/strategy game about forcing a simulated city into perfect stillness. In development. | Unity 6, C#, NavMesh |
+| [**ValBlx**](https://valblx.vercel.app/) | Blocky 5v5 tactical shooter, playable in the browser | Web |
+| [**VR Cube Placement**](https://github.com/ZeonArc/vr-cube-placement) | VR object-placement task with simulator support | Unity 6, XR Interaction Toolkit, OpenXR |
+| [**PixelMine**](https://github.com/ZeonArc/PixelMine) | Minecraft-inspired sandbox with procedural chunks | Java |
+| [**TerrariaClone**](https://github.com/ZeonArc/TerrariaClone) | Terraria-style 2D game | C++, OpenGL |
+| [**Hybrid QML Cyst Prediction**](https://github.com/ZeonArc/hybrid-qml-cyst-prediction) | Classical-quantum model for kidney CT and ovarian ultrasound | ResNet-18, PennyLane, FastAPI, React |
 
-    void currentFocus() {
-        cout << "Building scalable gameplay systems and immersive experiences.";
-    }
-};
-```
-
-| | |
-|---|---|
-| 🎮 **Gameplay Programming** | 🤖 **AI-Driven Interactions** |
-| 🌍 **Procedural World Generation** | ⚡ **Real-Time Systems** |
-| 🧠 **Full-Stack SaaS Applications** | 🎓 **Unity Certified Associate** |
-
----
-
-## 🎯 Focus Tracker
-
-A live tracker of what I'm working on. It's rendered from [`data/tracker.json`](data/tracker.json) by a [GitHub Action](.github/workflows/profile-tracker.yml).
+<details>
+<summary align="center"><h3>Dev Activity 📈</h3></summary>
 
 <!--FOCUS:START-->
 | Focus area | Status | Progress |
@@ -64,9 +100,7 @@ A live tracker of what I'm working on. It's rendered from [`data/tracker.json`](
 | Large-scale game project contributions | Planned | `██░░░░░░░░` 20% |
 <!--FOCUS:END-->
 
-<details open>
-<summary><b>⚡ Latest GitHub activity</b></summary>
-<br>
+**Latest activity**
 
 <!--ACTIVITY:START-->
 - 🍴 Forked [NVIDIA/aerial-cuda-accelerated-ran](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) — <sub>2d ago</sub>
@@ -76,11 +110,7 @@ A live tracker of what I'm working on. It's rendered from [`data/tracker.json`](
 - ✨ Created branch in [ZeonArc/hybrid-qml-cyst-prediction](https://github.com/ZeonArc/hybrid-qml-cyst-prediction) — <sub>7d ago</sub>
 <!--ACTIVITY:END-->
 
-</details>
-
-<details open>
-<summary><b>📦 Recently active repositories</b></summary>
-<br>
+**Recently active repositories**
 
 <!--REPOS:START-->
 | Repository | Language | ⭐ | Last push |
@@ -92,167 +122,24 @@ A live tracker of what I'm working on. It's rendered from [`data/tracker.json`](
 | [ArcEngineC-](https://github.com/ZeonArc/ArcEngineC-) | C# | 1 | 93d ago |
 <!--REPOS:END-->
 
-</details>
-
 <!--UPDATED:START-->
 <sub>Last updated: 2026-12-25 13:40 UTC</sub>
 <!--UPDATED:END-->
 
----
-
-## ⚙️ Tech Stack
-
-<div align="center">
-
-| Domain | Technologies |
-|:---:|:---|
-| **🎮 Game Development** | <img src="https://skillicons.dev/icons?i=unity,unreal,cs,cpp,godot,blender" alt="Unity, Unreal, C#, C++, Godot, Blender" /> |
-| **🌐 Full-Stack** | <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,ts,mongodb,tailwind" alt="React, Next.js, Node.js, TypeScript, MongoDB, Tailwind" /> |
-| **☁️ Tools & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,docker,firebase,gcp,vscode" alt="Git, GitHub, Docker, Firebase, GCP, VS Code" /> |
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-| Project | Description | Tech |
-|---|---|---|
-| 🎯 **Equilibrium** | Strategy-based Unity game with adaptive AI systems and immersive rendering pipelines | Unity, C#, NavMesh |
-| 🌍 **PixelMine** | Minecraft-inspired procedural sandbox world with chunk generation | Java, OOP |
-| 🤖 **DocuGitHub** | AI-powered SaaS platform for software documentation generation | Next.js, OpenAI, GCP |
-
-</div>
-
-<details>
-<summary><b>🎯 Equilibrium — details</b></summary>
-
-```yaml
-Engine: Unity 6
-Language: C#
-Architecture: Singleton-Based
-Features:
-  - Dynamic NPC AI
-  - NavMesh Navigation
-  - Audio Mixer Systems
-  - URP Post Processing
-```
-
 </details>
 
 <details>
-<summary><b>🌍 PixelMine — details</b></summary>
-
-```yaml
-Inspired By: Minecraft
-Core Systems:
-  - Procedural Biome Generation
-  - Chunk Rendering
-  - Camera Systems
-  - Object-Oriented World Logic
-```
-
-</details>
-
-<details>
-<summary><b>🤖 DocuGitHub — details</b></summary>
-
-```yaml
-Stack:
-  - Next.js
-  - OpenAI API
-  - GCP
-Features:
-  - AI Documentation
-  - Mermaid.js Architecture Diagrams
-  - Zero-Retention Processing
-```
-
-</details>
-
-More on my [GitHub profile](https://github.com/ZeonArc) and [portfolio](https://harishvportfolio.vercel.app/).
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%"><img src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" width="100%" /></td>
-<td width="50%"><img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="100%" /></td>
-</tr>
-<tr>
-<td width="50%"><img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages by repository" width="100%" /></td>
-<td width="50%"><img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commit" width="100%" /></td>
-</tr>
-</table>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=ZeonArc&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-
-<br><br>
-
-<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution skyline" width="100%" />
-
-</div>
-
-<sub>Cards are generated by GitHub Actions and stored in this repo, so they don't depend on third-party servers.</sub>
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-<img src="assets/achievements.svg" alt="Achievements" width="100%" />
-
-</div>
-
-
----
-
-## 🎯 Current Goals
-
-```diff
-+ Build immersive gameplay systems
-+ Master advanced Unity architecture
-+ Contribute to large-scale game projects
-+ Explore AI-driven interactive experiences
-```
-
----
-
-## 🐍 Contribution Snake
+<summary align="center"><h3>Contributions 🐍</h3></summary>
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZeonArc/ZeonArc/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZeonArc/ZeonArc/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/ZeonArc/ZeonArc/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/ZeonArc/ZeonArc/output/github-contribution-grid-snake.svg" />
 </picture>
 
-</div>
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-<a href="https://linkedin.com/in/harishvdev"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://harishvportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-<a href="mailto:harishvofficialwork@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-
-<br><br>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
-
-<br>
-
-<sub><b>Building immersive systems, one project at a time.</b></sub>
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution skyline" />
 
 </div>
+
+</details>
