@@ -17,11 +17,12 @@
 
 <h3 align="center">Press Start 🎮</h3>
 
-<a href="https://valblx.vercel.app/"><img align="left" src="assets/console.svg" width="48%" alt="Play ValBlx, my 5v5 browser shooter" /></a>
-<img align="right" src="profile-summary-card-output/tokyonight/3-stats.svg" width="48%" alt="GitHub stats" />
-<img align="right" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="48%" alt="Top languages by repository" />
+<a href="https://valblx.vercel.app/"><img src="assets/console.svg" width="100%" alt="Play ValBlx, my 5v5 browser shooter" /></a>
 
-<br clear="all" />
+<p align="center">
+<img src="profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub stats" />
+<img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Top languages by repository" />
+</p>
 
 <p align="center">
 <a href="https://linkedin.com/in/harishvdev"><img src="assets/social/linkedin.svg" width="23%" alt="LinkedIn" /></a>
