@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 DATA = ROOT / "data" / "tracker.json"
 USER = os.environ.get("GITHUB_USER", "ZeonArc")
-BAR_WIDTH = 10
+BAR_STEP = 5  # assets/bars/ has one image per 5%
 
 
 def api(path):
@@ -58,9 +58,9 @@ def render_focus():
     rows = ["| Focus area | Status | Progress |", "|---|---|---|"]
     for it in items:
         pct = max(0, min(100, int(it["progress"])))
-        filled = round(pct / 100 * BAR_WIDTH)
-        bar = "█" * filled + "░" * (BAR_WIDTH - filled)
-        rows.append(f"| {esc(it['name'])} | {esc(it['status'])} | `{bar}` {pct}% |")
+        step = round(pct / BAR_STEP) * BAR_STEP
+        bar = f'<img src="assets/bars/{step}.svg" width="140" alt="" />'
+        rows.append(f"| {esc(it['name'])} | {esc(it['status'])} | {bar} {pct}% |")
     return "\n".join(rows)
 
 
@@ -90,6 +90,8 @@ def describe(ev):
 def render_activity(limit=5):
     lines = []
     for ev in api(f"/users/{USER}/events/public?per_page=50"):
+        if ev["repo"]["name"].lower() == f"{USER}/{USER}".lower():
+            continue  # skip edits to this profile README
         text = describe(ev)
         if text:
             lines.append(f"- {text} — <sub>{ago(ev['created_at'])}</sub>")

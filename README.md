@@ -15,66 +15,20 @@
 
 </div>
 
-<!-- POKEMON:START (delete down to POKEMON:END if the game server goes offline) -->
-<h3>🎮 Let's play Pokémon together~</h3>
-<table align="left" border="2" cellpadding="12" cellspacing="0">
-  <tr>
-    <td align="center" valign="top">
-      <img src="https://toy.cloudreve.org/image" width="280" alt="Live shared Pokémon game screen"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <table border="0" cellpadding="6" cellspacing="0">
-        <tr>
-          <td align="center" valign="middle">
-            <table border="0" cellpadding="0" cellspacing="0">
-              <tr>
-                <td width="55"></td>
-                <td align="center"><a href="https://toy.cloudreve.org/control?button=2&callback=https://github.com/ZeonArc"><img src="assets/pad/up.svg" width="55" alt="up"/></a></td>
-                <td width="55"></td>
-              </tr>
-              <tr>
-                <td align="center"><a href="https://toy.cloudreve.org/control?button=1&callback=https://github.com/ZeonArc"><img src="assets/pad/left.svg" width="55" alt="left"/></a></td>
-                <td width="55"></td>
-                <td align="center"><a href="https://toy.cloudreve.org/control?button=0&callback=https://github.com/ZeonArc"><img src="assets/pad/right.svg" width="55" alt="right"/></a></td>
-              </tr>
-              <tr>
-                <td width="55"></td>
-                <td align="center"><a href="https://toy.cloudreve.org/control?button=3&callback=https://github.com/ZeonArc"><img src="assets/pad/down.svg" width="55" alt="down"/></a></td>
-                <td width="55"></td>
-              </tr>
-            </table>
-          </td>
-          <td align="center" valign="middle">
-            <a href="https://toy.cloudreve.org/control?button=5&callback=https://github.com/ZeonArc"><img src="assets/pad/b.svg" width="50" alt="b"/></a><br>
-            <a href="https://toy.cloudreve.org/control?button=4&callback=https://github.com/ZeonArc"><img src="assets/pad/a.svg" width="50" alt="a"/></a>
-          </td>
-        </tr>
-        <tr>
-          <td colspan="2" align="center"><br>
-            <a href="https://toy.cloudreve.org/control?button=6&callback=https://github.com/ZeonArc"><img src="assets/pad/select.svg" width="65" alt="select"/></a> <a href="https://toy.cloudreve.org/control?button=7&callback=https://github.com/ZeonArc"><img src="assets/pad/start.svg" width="65" alt="start"/></a>
-          </td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
-<!-- POKEMON:END -->
+<h3 align="center">Press Start 🎮</h3>
 
-<div align="right">
-<h3>📊 Stats & Socials :3</h3>
-<img src="profile-summary-card-output/tokyonight/3-stats.svg" height="175" alt="GitHub stats" /><br>
-<br>
-<img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" height="175" alt="Top languages by repository" /><br>
-<br>
-<a href="https://linkedin.com/in/harishvdev"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://harishvgamedev.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-151515?style=for-the-badge&logo=vercel&logoColor=white"/></a><br>
-<a href="https://zeonarc.itch.io"><img alt="itch.io" src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white"/></a>
-<a href="mailto:harishvofficialwork@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</div>
+<a href="https://valblx.vercel.app/"><img align="left" src="assets/console.svg" width="48%" alt="Play ValBlx, my 5v5 browser shooter" /></a>
+<img align="right" src="profile-summary-card-output/tokyonight/3-stats.svg" width="48%" alt="GitHub stats" />
+<img align="right" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="48%" alt="Top languages by repository" />
 
-<br clear="all">
+<br clear="all" />
+
+<p align="center">
+<a href="https://linkedin.com/in/harishvdev"><img src="assets/social/linkedin.svg" width="23%" alt="LinkedIn" /></a>
+<a href="https://harishvgamedev.vercel.app"><img src="assets/social/portfolio.svg" width="23%" alt="Portfolio" /></a>
+<a href="https://zeonarc.itch.io"><img src="assets/social/itch.svg" width="23%" alt="itch.io" /></a>
+<a href="mailto:harishvofficialwork@gmail.com"><img src="assets/social/email.svg" width="23%" alt="Email" /></a>
+</p>
 
 <h3 align="center">Things I've Built 🚀</h3>
 
@@ -94,17 +48,15 @@
 <!--FOCUS:START-->
 | Focus area | Status | Progress |
 |---|---|---|
-| Gameplay systems architecture | In progress | `██████░░░░` 60% |
-| Advanced Unity (DOTS / URP) | In progress | `████░░░░░░` 40% |
-| AI-driven interactive experiences | In progress | `█████░░░░░` 50% |
-| Large-scale game project contributions | Planned | `██░░░░░░░░` 20% |
+| Gameplay systems architecture | In progress | <img src="assets/bars/60.svg" width="140" alt="" /> 60% |
+| Advanced Unity (DOTS / URP) | In progress | <img src="assets/bars/40.svg" width="140" alt="" /> 40% |
+| AI-driven interactive experiences | In progress | <img src="assets/bars/50.svg" width="140" alt="" /> 50% |
+| Large-scale game project contributions | Planned | <img src="assets/bars/20.svg" width="140" alt="" /> 20% |
 <!--FOCUS:END-->
 
 **Latest activity**
 
 <!--ACTIVITY:START-->
-- 🔀 Merged pull request in [ZeonArc/ZeonArc](https://github.com/ZeonArc/ZeonArc) — <sub>10h ago</sub>
-- 🔀 Opened pull request in [ZeonArc/ZeonArc](https://github.com/ZeonArc/ZeonArc) — <sub>10h ago</sub>
 - 🍴 Forked [NVIDIA/aerial-cuda-accelerated-ran](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) — <sub>2d ago</sub>
 - ✨ Created branch in [ZeonArc/hybrid-qml-cyst-prediction](https://github.com/ZeonArc/hybrid-qml-cyst-prediction) — <sub>8d ago</sub>
 - ⬆️ Pushed 1 commit to [ZeonArc/hybrid-qml-cyst-prediction](https://github.com/ZeonArc/hybrid-qml-cyst-prediction) — <sub>8d ago</sub>
