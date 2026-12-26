@@ -147,7 +147,7 @@ def render_badges():
         tier = next((v for k, v in tiers.items() if f"-{k}" in src), "")
         note = BADGE_NOTES.get(name, "GitHub achievement")
         cells.append(
-            f'<td align="center" width="180"><a href="{url}"><img src="{src}" width="110" '
+            f'<td align="center" width="180"><a href="{url}"><img src="{src}" width="68" '
             f'alt="{name}{tier}" /></a><br><b>{name}{tier}</b><br><sub>{note}</sub></td>'
         )
     rows = [cells[i:i + 4] for i in range(0, len(cells), 4)]

@@ -5,9 +5,9 @@
 <!--BADGES:START-->
 <table align="center">
 <tr>
-<td align="center" width="180"><a href="https://github.com/ZeonArc?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="110" alt="Pull Shark x2" /></a><br><b>Pull Shark x2</b><br><sub>Merged pull requests</sub></td>
-<td align="center" width="180"><a href="https://github.com/ZeonArc?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="110" alt="YOLO" /></a><br><b>YOLO</b><br><sub>Merged without a review</sub></td>
-<td align="center" width="180"><a href="https://github.com/ZeonArc?tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="110" alt="Pair Extraordinaire" /></a><br><b>Pair Extraordinaire</b><br><sub>Co-authored merged work</sub></td>
+<td align="center" width="180"><a href="https://github.com/ZeonArc?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="68" alt="Pull Shark x2" /></a><br><b>Pull Shark x2</b><br><sub>Merged pull requests</sub></td>
+<td align="center" width="180"><a href="https://github.com/ZeonArc?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="68" alt="YOLO" /></a><br><b>YOLO</b><br><sub>Merged without a review</sub></td>
+<td align="center" width="180"><a href="https://github.com/ZeonArc?tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="68" alt="Pair Extraordinaire" /></a><br><b>Pair Extraordinaire</b><br><sub>Co-authored merged work</sub></td>
 </tr>
 </table>
 <!--BADGES:END-->
