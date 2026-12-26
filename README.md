@@ -1,19 +1,29 @@
 <img src="assets/profile_tui.svg" width="100%" alt="Harish V: game developer, gameplay systems and AI, B.Tech CSE at SRMIST Trichy" />
 
-<div align="center">
+<h3 align="center">Badges 🏅</h3>
 
-<details>
-<summary><h3>Achievements & Toolbox 🏅</h3></summary>
+<!--BADGES:START-->
+<table align="center">
+<tr>
+<td align="center" width="180"><a href="https://github.com/ZeonArc?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="110" alt="Pull Shark x2" /></a><br><b>Pull Shark x2</b><br><sub>Merged pull requests</sub></td>
+<td align="center" width="180"><a href="https://github.com/ZeonArc?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="110" alt="YOLO" /></a><br><b>YOLO</b><br><sub>Merged without a review</sub></td>
+<td align="center" width="180"><a href="https://github.com/ZeonArc?tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="110" alt="Pair Extraordinaire" /></a><br><b>Pair Extraordinaire</b><br><sub>Co-authored merged work</sub></td>
+</tr>
+</table>
+<!--BADGES:END-->
 
-<img src="assets/achievements.svg" width="100%" alt="Unity Certified Associate; Founder and President of GForge Game Dev Club" />
+<p align="center">
+<img src="assets/credentials/unity.svg" width="412" alt="Unity Certified Associate, Game Developer" />
+<img src="assets/credentials/gforge.svg" width="412" alt="Founder &amp; President, GForge Game Dev Club" />
+</p>
 
-| Game Dev | Full-Stack | Tools |
-|:---:|:---:|:---:|
-| <img src="https://skillicons.dev/icons?i=unity,unreal,cs,cpp,blender&perline=3" alt="Unity, Unreal, C#, C++, Blender" /> | <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,ts,mongodb,tailwind&perline=3" alt="React, Next.js, Node.js, TypeScript, MongoDB, Tailwind" /> | <img src="https://skillicons.dev/icons?i=git,github,docker,firebase,gcp,linux&perline=3" alt="Git, GitHub, Docker, Firebase, GCP, Linux" /> |
+<h3 align="center">Toolbox 🧰</h3>
 
-</details>
-
-</div>
+<p align="center">
+<img src="assets/toolbox/game-dev.svg" width="270" alt="Game Dev: Unity, Unreal Engine, C#, C++, Godot, Blender" />
+<img src="assets/toolbox/full-stack.svg" width="270" alt="Full-Stack: React, Next.js, Node.js, TypeScript, MongoDB, Tailwind CSS" />
+<img src="assets/toolbox/tools.svg" width="270" alt="Tools: Git, GitHub, Docker, Firebase, Google Cloud, Linux" />
+</p>
 
 <h3 align="center">Press Start 🎮</h3>
 

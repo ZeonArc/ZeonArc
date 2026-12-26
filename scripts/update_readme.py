@@ -9,6 +9,7 @@ Sections rendered:
   FOCUS     - progress bars from data/tracker.json
   ACTIVITY  - latest public GitHub events for the profile owner
   REPOS     - most recently pushed public repositories
+  BADGES    - GitHub achievements earned by the profile owner
   UPDATED   - UTC timestamp of the last run
 
 Standard library only. Set GITHUB_TOKEN to raise the API rate limit.
@@ -114,6 +115,46 @@ def render_repos(limit=5):
     return "\n".join(rows)
 
 
+# What each GitHub achievement is awarded for (first tier).
+BADGE_NOTES = {
+    "Pull Shark": "Merged pull requests",
+    "YOLO": "Merged without a review",
+    "Pair Extraordinaire": "Co-authored merged work",
+    "Quickdraw": "Closed within 5 minutes",
+    "Starstruck": "A repo with 16+ stars",
+    "Galaxy Brain": "Accepted answers",
+    "Public Sponsor": "Sponsors open source",
+}
+
+
+def render_badges():
+    """Read earned achievements from the public page (there is no API for them)."""
+    url = f"https://github.com/{USER}?tab=achievements"
+    req = urllib.request.Request(url, headers={"User-Agent": "profile-tracker"})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        page = resp.read().decode("utf-8", "replace")
+    badges = {}
+    for tag in re.findall(r"<img\b[^>]*>", page):
+        alt = re.search(r'alt="Achievement: ([^"<>]+)"', tag)
+        src = re.search(r'src="(https://github\.githubassets\.com/[^"<>\s]+)"', tag)
+        if alt and src:
+            badges.setdefault(alt.group(1), src.group(1))
+    if not badges:
+        raise ValueError("no achievements found on the profile page")
+    tiers = {"bronze": " x2", "silver": " x3", "gold": " x4"}
+    cells = []
+    for name, src in badges.items():
+        tier = next((v for k, v in tiers.items() if f"-{k}" in src), "")
+        note = BADGE_NOTES.get(name, "GitHub achievement")
+        cells.append(
+            f'<td align="center" width="180"><a href="{url}"><img src="{src}" width="110" '
+            f'alt="{name}{tier}" /></a><br><b>{name}{tier}</b><br><sub>{note}</sub></td>'
+        )
+    rows = [cells[i:i + 4] for i in range(0, len(cells), 4)]
+    body = "\n".join("<tr>\n" + "\n".join(r) + "\n</tr>" for r in rows)
+    return f'<table align="center">\n{body}\n</table>'
+
+
 def replace(text, key, body):
     pattern = re.compile(rf"(<!--{key}:START-->)(.*?)(<!--{key}:END-->)", re.S)
     if not pattern.search(text):
@@ -134,7 +175,7 @@ def main():
     text = README.read_text(encoding="utf-8")
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     text = replace(text, "FOCUS", render_focus())
-    for key, fn in (("ACTIVITY", render_activity), ("REPOS", render_repos)):
+    for key, fn in (("ACTIVITY", render_activity), ("REPOS", render_repos), ("BADGES", render_badges)):
         body = safe(fn, None)
         if body is not None:
             text = replace(text, key, body)
